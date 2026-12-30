@@ -1,0 +1,3 @@
+exit_code=0 seconds=23 date=2026-12-30T16:02:02Z mode=clean(.lake/build removed, .lake/packages retained)
+audit_exit=0 seconds=7
+coverage_exit=0 seconds=7

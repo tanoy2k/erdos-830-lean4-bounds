@@ -1,0 +1,15 @@
+name = "Amicable"
+version = "1.0.0"
+defaultTargets = ["Amicable"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Amicable"
+moreLeanArgs = ["-M", "3072"]
